@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "winston-salem recreation and parks",
+    "slug": "winston-salem-recreation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/splash.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/logo_white.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#4570FD"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.qirrat.winstonsalemrecreation",
+      "icon": "./assets/images/splash.png",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.qirrat.winstonsalemrecreation",
+      "icon": "./assets/images/splash.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/splash.png"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser",
+      "expo-splash-screen",
+      "expo-localization",
+      "expo-mail-composer",
+      "expo-maps"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f8e6d882-7cb4-4ea4-a8bf-2e53a18cce31"
+      }
+    }
+  }
+}
