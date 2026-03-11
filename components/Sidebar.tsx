@@ -181,7 +181,7 @@ App Version: ${Constants.expoConfig?.version || '1.2.1'}
 AppStudio Version: 5.5.180`;
 
       const result = await MailComposer.composeAsync({
-        recipients: ['joshuabi@cityofws.org'],
+        recipients: ['erikaa@cityofws.org'],
         ccRecipients: ['m.ammarwaheed@icloud.com'],
         subject: 'Feedback for Winston-Salem Recreation & Parks',
         body: deviceInfo,
